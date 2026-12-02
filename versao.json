@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.248",
-  "publicada_em": "2026-11-29",
-  "nota": "iknow: quando a sessão vence, o login abre direto, sem a abertura do AURA, e volta para o iknow depois de entrar. Saúde do ERP: o que mudou na atualização.",
+  "versao": "0.9.249",
+  "publicada_em": "2026-12-02",
+  "nota": "iknow: lupa para buscar beneficiários, com a visão do todo (internados, inadimplentes, risco crítico e maiores custos) e a ficha da pessoa só para ver. Releases: aviso das novidades para quem ainda não viu.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.249",
+      "publicada_em": "2026-12-02",
+      "nota": "iknow: lupa para buscar beneficiários, com a visão do todo (internados, inadimplentes, risco crítico e maiores custos) e a ficha da pessoa só para ver. Releases: aviso das novidades para quem ainda não viu."
+    },
     {
       "versao": "0.9.248",
       "publicada_em": "2026-11-29",
