@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.249",
+  "versao": "0.9.250",
   "publicada_em": "2026-12-02",
-  "nota": "iknow: lupa para buscar beneficiários, com a visão do todo (internados, inadimplentes, risco crítico e maiores custos) e a ficha da pessoa só para ver. Releases: aviso das novidades para quem ainda não viu.",
+  "nota": "Gestão de Projetos: o cronograma se desloca sozinho. Mudar o início do projeto, a duração de uma tarefa ou uma dependência empurra o restante, e antes de salvar aparece o quanto o fim do projeto anda. Feriados passam a contar (aba Feriados no Admin do módulo). Desvio passa a ser a mudança que empurra o prazo depois do plano aprovado.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.250",
+      "publicada_em": "2026-12-02",
+      "nota": "Gestão de Projetos: o cronograma se desloca sozinho. Mudar o início do projeto, a duração de uma tarefa ou uma dependência empurra o restante, e antes de salvar aparece o quanto o fim do projeto anda. Feriados passam a contar (aba Feriados no Admin do módulo). Desvio passa a ser a mudança que empurra o prazo depois do plano aprovado."
+    },
     {
       "versao": "0.9.249",
       "publicada_em": "2026-12-02",
