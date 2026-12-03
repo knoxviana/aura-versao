@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.252",
+  "versao": "0.9.253",
   "publicada_em": "2026-12-03",
-  "nota": "Inteligência de Custo: busca de prestador por CNPJ (com ou sem pontuação), sem acento e por apelido da marca (DASA acha DIAGNOSTICOS DA AMERICA).",
+  "nota": "Rede e preços: somar vários CNPJs num lado da comparação; diferença mês a mês com pontos vermelho e verde e frase de quantos meses saiu mais caro.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.253",
+      "publicada_em": "2026-12-03",
+      "nota": "Rede e preços: somar vários CNPJs num lado da comparação; diferença mês a mês com pontos vermelho e verde e frase de quantos meses saiu mais caro."
+    },
     {
       "versao": "0.9.252",
       "publicada_em": "2026-12-03",
