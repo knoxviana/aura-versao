@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.254",
+  "versao": "0.9.255",
   "publicada_em": "2026-12-03",
-  "nota": "Rede e preços: mês sem comparação fica em branco (não em zero), soma dos meses explicada e 'Onde está a diferença' com os 10 procedimentos que mais pesam.",
+  "nota": "Rede e preços: escolher os CNPJs completos de cada cartão (mesmo hospital), atalho mostra empresa e unidades, reembolso fora do cartão ELOSAÚDE; cache da tela",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.255",
+      "publicada_em": "2026-12-03",
+      "nota": "Rede e preços: escolher os CNPJs completos de cada cartão (mesmo hospital), atalho mostra empresa e unidades, reembolso fora do cartão ELOSAÚDE; cache da tela"
+    },
     {
       "versao": "0.9.254",
       "publicada_em": "2026-12-03",
