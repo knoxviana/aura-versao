@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.253",
+  "versao": "0.9.254",
   "publicada_em": "2026-12-03",
-  "nota": "Rede e preços: somar vários CNPJs num lado da comparação; diferença mês a mês com pontos vermelho e verde e frase de quantos meses saiu mais caro.",
+  "nota": "Rede e preços: mês sem comparação fica em branco (não em zero), soma dos meses explicada e 'Onde está a diferença' com os 10 procedimentos que mais pesam.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.254",
+      "publicada_em": "2026-12-03",
+      "nota": "Rede e preços: mês sem comparação fica em branco (não em zero), soma dos meses explicada e 'Onde está a diferença' com os 10 procedimentos que mais pesam."
+    },
     {
       "versao": "0.9.253",
       "publicada_em": "2026-12-03",
