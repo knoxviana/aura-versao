@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.251",
-  "publicada_em": "2026-12-02",
-  "nota": "Cartões de saúde com a imagem real do app no iknow e no Plantão",
+  "versao": "0.9.252",
+  "publicada_em": "2026-12-03",
+  "nota": "Inteligência de Custo: busca de prestador por CNPJ (com ou sem pontuação), sem acento e por apelido da marca (DASA acha DIAGNOSTICOS DA AMERICA).",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.252",
+      "publicada_em": "2026-12-03",
+      "nota": "Inteligência de Custo: busca de prestador por CNPJ (com ou sem pontuação), sem acento e por apelido da marca (DASA acha DIAGNOSTICOS DA AMERICA)."
+    },
     {
       "versao": "0.9.251",
       "publicada_em": "2026-12-02",
