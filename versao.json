@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.255",
-  "publicada_em": "2026-12-03",
-  "nota": "Rede e preços: escolher os CNPJs completos de cada cartão (mesmo hospital), atalho mostra empresa e unidades, reembolso fora do cartão ELOSAÚDE; cache da tela",
+  "versao": "0.9.256",
+  "publicada_em": "2026-12-04",
+  "nota": "Observações na tela: comentar qualquer ponto da Inteligência de Custo e do Painel de atendimentos, com aprovador por tela escolhido pelo administrador",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.256",
+      "publicada_em": "2026-12-04",
+      "nota": "Observações na tela: comentar qualquer ponto da Inteligência de Custo e do Painel de atendimentos, com aprovador por tela escolhido pelo administrador"
+    },
     {
       "versao": "0.9.255",
       "publicada_em": "2026-12-03",
