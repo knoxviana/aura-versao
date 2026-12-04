@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.256",
+  "versao": "0.9.257",
   "publicada_em": "2026-12-04",
-  "nota": "Observações na tela: comentar qualquer ponto da Inteligência de Custo e do Painel de atendimentos, com aprovador por tela escolhido pelo administrador",
+  "nota": "Comentários na tela em roxo, para destacar da tela",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.257",
+      "publicada_em": "2026-12-04",
+      "nota": "Comentários na tela em roxo, para destacar da tela"
+    },
     {
       "versao": "0.9.256",
       "publicada_em": "2026-12-04",
