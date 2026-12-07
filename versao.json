@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.257",
-  "publicada_em": "2026-12-04",
-  "nota": "Comentários na tela em roxo, para destacar da tela",
+  "versao": "0.9.258",
+  "publicada_em": "2026-12-07",
+  "nota": "Gestão de Projetos: Plano > Atividades (lista editável, várias pessoas por atividade, desvio na linha) e Produtos e módulos (melhoria contínua até 16 h, custo só para quem for liberado)",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.258",
+      "publicada_em": "2026-12-07",
+      "nota": "Gestão de Projetos: Plano > Atividades (lista editável, várias pessoas por atividade, desvio na linha) e Produtos e módulos (melhoria contínua até 16 h, custo só para quem for liberado)"
+    },
     {
       "versao": "0.9.257",
       "publicada_em": "2026-12-04",
