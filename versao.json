@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.259",
-  "publicada_em": "2026-12-07",
-  "nota": "Rede e preços: simulador sem exame de laboratório em materiais, período por extenso, exportar a comparação para planilha e unidades sem conta no período",
+  "versao": "0.9.260",
+  "publicada_em": "2026-12-08",
+  "nota": "Gestão de Projetos: painel lateral da tarefa (estilo monday). Esperando você agrupado; tarefa com transferir e cancelar com motivo, pedir ajuda e histórico.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.260",
+      "publicada_em": "2026-12-08",
+      "nota": "Gestão de Projetos: painel lateral da tarefa (estilo monday). Esperando você agrupado; tarefa com transferir e cancelar com motivo, pedir ajuda e histórico."
+    },
     {
       "versao": "0.9.259",
       "publicada_em": "2026-12-07",
