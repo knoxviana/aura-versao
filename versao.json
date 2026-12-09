@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.261",
-  "publicada_em": "2026-12-08",
-  "nota": "Saúde do ERP: aba Geração de mensalidade explica cada erro da geração e avisa no Chat quando uma geração termina com contrato pendente.",
+  "versao": "0.9.262",
+  "publicada_em": "2026-12-09",
+  "nota": "Menu ganha a área Desempenho operacional (Sala ao vivo, Painel de atendimentos e as produções de Reembolso e Contas Médicas). Observações na tela podem ser ligadas em todas as telas do menu (Configurações › Operadora). Radar: o balão do procedimento não é mais cortado no Escalonamento.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.262",
+      "publicada_em": "2026-12-09",
+      "nota": "Menu ganha a área Desempenho operacional (Sala ao vivo, Painel de atendimentos e as produções de Reembolso e Contas Médicas). Observações na tela podem ser ligadas em todas as telas do menu (Configurações › Operadora). Radar: o balão do procedimento não é mais cortado no Escalonamento."
+    },
     {
       "versao": "0.9.261",
       "publicada_em": "2026-12-08",
