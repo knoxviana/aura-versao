@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.262",
-  "publicada_em": "2026-12-09",
-  "nota": "Menu ganha a área Desempenho operacional (Sala ao vivo, Painel de atendimentos e as produções de Reembolso e Contas Médicas). Observações na tela podem ser ligadas em todas as telas do menu (Configurações › Operadora). Radar: o balão do procedimento não é mais cortado no Escalonamento.",
+  "versao": "0.9.263",
+  "publicada_em": "2026-12-10",
+  "nota": "Sala das automações: a máquina confere a própria agenda todo dia e a Sala fica vermelha antes do horário se a tarefa sumir, for desligada ou mudar. Produção de Contas Médicas: período antigo do ranking mostra as ausências dele.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.263",
+      "publicada_em": "2026-12-10",
+      "nota": "Sala das automações: a máquina confere a própria agenda todo dia e a Sala fica vermelha antes do horário se a tarefa sumir, for desligada ou mudar. Produção de Contas Médicas: período antigo do ranking mostra as ausências dele."
+    },
     {
       "versao": "0.9.262",
       "publicada_em": "2026-12-09",
