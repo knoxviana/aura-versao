@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.263",
+  "versao": "0.9.264",
   "publicada_em": "2026-12-10",
-  "nota": "Sala das automações: a máquina confere a própria agenda todo dia e a Sala fica vermelha antes do horário se a tarefa sumir, for desligada ou mudar. Produção de Contas Médicas: período antigo do ranking mostra as ausências dele.",
+  "nota": "Observações na tela no padrão do Cidrall: barra fixa com Marcar ponto livre e Observações, comentário abre ao lado do ponto, lista de todas as telas agrupada por situação com Ir para a tela, resposta da equipe e Copiar relatório. Vale também na Gestão de Projetos.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.264",
+      "publicada_em": "2026-12-10",
+      "nota": "Observações na tela no padrão do Cidrall: barra fixa com Marcar ponto livre e Observações, comentário abre ao lado do ponto, lista de todas as telas agrupada por situação com Ir para a tela, resposta da equipe e Copiar relatório. Vale também na Gestão de Projetos."
+    },
     {
       "versao": "0.9.263",
       "publicada_em": "2026-12-10",
