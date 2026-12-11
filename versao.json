@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.266",
+  "versao": "0.9.267",
   "publicada_em": "2026-12-11",
-  "nota": "Endereços do app: tela nova em Carteira e cuidado lista quem atualizou o endereço no app, compara com o MV-SOUL e permite aprovar a gravação (modo de ensaio até o usuário de gravação ser configurado).",
+  "nota": "Dashboard de Atendimentos: card Endereços do app mostra quantos beneficiários aguardam aprovação do endereço atualizado no app, com aprovados e pedido mais antigo; clique abre a tela de aprovação.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.267",
+      "publicada_em": "2026-12-11",
+      "nota": "Dashboard de Atendimentos: card Endereços do app mostra quantos beneficiários aguardam aprovação do endereço atualizado no app, com aprovados e pedido mais antigo; clique abre a tela de aprovação."
+    },
     {
       "versao": "0.9.266",
       "publicada_em": "2026-12-11",
