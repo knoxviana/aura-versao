@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.265",
+  "versao": "0.9.266",
   "publicada_em": "2026-12-11",
-  "nota": "Observações na tela: o painel do comentário não passa mais da borda de baixo da tela; a conversa rola por dentro e a resposta e os botões ficam sempre visíveis.",
+  "nota": "Endereços do app: tela nova em Carteira e cuidado lista quem atualizou o endereço no app, compara com o MV-SOUL e permite aprovar a gravação (modo de ensaio até o usuário de gravação ser configurado).",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.266",
+      "publicada_em": "2026-12-11",
+      "nota": "Endereços do app: tela nova em Carteira e cuidado lista quem atualizou o endereço no app, compara com o MV-SOUL e permite aprovar a gravação (modo de ensaio até o usuário de gravação ser configurado)."
+    },
     {
       "versao": "0.9.265",
       "publicada_em": "2026-12-11",
