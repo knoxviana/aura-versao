@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.267",
-  "publicada_em": "2026-12-11",
-  "nota": "Dashboard de Atendimentos: card Endereços do app mostra quantos beneficiários aguardam aprovação do endereço atualizado no app, com aprovados e pedido mais antigo; clique abre a tela de aprovação.",
+  "versao": "0.9.268",
+  "publicada_em": "2026-12-14",
+  "nota": "Sala ao vivo: a reprise agora deixa escolher quantos dias ver, de 24 h a 30 dias (antes era fixo em 24 h).",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.268",
+      "publicada_em": "2026-12-14",
+      "nota": "Sala ao vivo: a reprise agora deixa escolher quantos dias ver, de 24 h a 30 dias (antes era fixo em 24 h)."
+    },
     {
       "versao": "0.9.267",
       "publicada_em": "2026-12-11",
