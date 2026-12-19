@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.269",
+  "versao": "0.9.270",
   "publicada_em": "2026-12-19",
-  "nota": "Protocolo ANS pode ser gerado pela rotina do Soul (FNC_PROTOCOLO_ANS); vem desligado, nada muda sem configurar PROTOCOLO_ORIGEM=soul",
+  "nota": "Protocolo pelo Soul: a rotina pode ser chamada em outro Oracle que não o da leitura (ORACLE_MV_ESCRITA_HOST/SERVICE). Desligado por padrão.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.270",
+      "publicada_em": "2026-12-19",
+      "nota": "Protocolo pelo Soul: a rotina pode ser chamada em outro Oracle que não o da leitura (ORACLE_MV_ESCRITA_HOST/SERVICE). Desligado por padrão."
+    },
     {
       "versao": "0.9.269",
       "publicada_em": "2026-12-19",
