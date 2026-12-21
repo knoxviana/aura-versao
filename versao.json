@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.272",
+  "versao": "0.9.273",
   "publicada_em": "2026-12-21",
-  "nota": "Observacoes: botao para esconder/mostrar as marcacoes na tela (comeca visivel, lembra a escolha por navegador).",
+  "nota": "Inteligencia de Custo: explicacao simples do preco medio. Painel de atendimentos: titulo do card do topo nao corta. Resultado por Plano: baixar Excel no Painel (niveis abertos) e no Por plano (conforme o filtro).",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.273",
+      "publicada_em": "2026-12-21",
+      "nota": "Inteligencia de Custo: explicacao simples do preco medio. Painel de atendimentos: titulo do card do topo nao corta. Resultado por Plano: baixar Excel no Painel (niveis abertos) e no Por plano (conforme o filtro)."
+    },
     {
       "versao": "0.9.272",
       "publicada_em": "2026-12-21",
