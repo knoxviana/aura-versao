@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.271",
+  "versao": "0.9.272",
   "publicada_em": "2026-12-21",
-  "nota": "Atendimento: comentarios em alfinete tambem nas telas de registro (atendimento aberto, ficha do beneficiario, Kanban), quando a operadora liga as observacoes em todas as telas.",
+  "nota": "Observacoes: botao para esconder/mostrar as marcacoes na tela (comeca visivel, lembra a escolha por navegador).",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.272",
+      "publicada_em": "2026-12-21",
+      "nota": "Observacoes: botao para esconder/mostrar as marcacoes na tela (comeca visivel, lembra a escolha por navegador)."
+    },
     {
       "versao": "0.9.271",
       "publicada_em": "2026-12-21",
