@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.270",
-  "publicada_em": "2026-12-19",
-  "nota": "Protocolo pelo Soul: a rotina pode ser chamada em outro Oracle que não o da leitura (ORACLE_MV_ESCRITA_HOST/SERVICE). Desligado por padrão.",
+  "versao": "0.9.271",
+  "publicada_em": "2026-12-21",
+  "nota": "Atendimento: comentarios em alfinete tambem nas telas de registro (atendimento aberto, ficha do beneficiario, Kanban), quando a operadora liga as observacoes em todas as telas.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.271",
+      "publicada_em": "2026-12-21",
+      "nota": "Atendimento: comentarios em alfinete tambem nas telas de registro (atendimento aberto, ficha do beneficiario, Kanban), quando a operadora liga as observacoes em todas as telas."
+    },
     {
       "versao": "0.9.270",
       "publicada_em": "2026-12-19",
