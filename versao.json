@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.275",
+  "versao": "0.9.276",
   "publicada_em": "2026-12-22",
-  "nota": "Seguranca: a documentacao tecnica da API (Swagger) deixa de ficar aberta na internet. O administrador abre pelo botao Documentacao da API, em Sobre esta instancia.",
+  "nota": "Endurecimento de seguranca da borda: cabecalhos de seguranca, versao do servidor escondida, /health publico enxuto (so status+versao) e redirect sem host interno. Sem mudanca de tela nem de regra.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.276",
+      "publicada_em": "2026-12-22",
+      "nota": "Endurecimento de seguranca da borda: cabecalhos de seguranca, versao do servidor escondida, /health publico enxuto (so status+versao) e redirect sem host interno. Sem mudanca de tela nem de regra."
+    },
     {
       "versao": "0.9.275",
       "publicada_em": "2026-12-22",
