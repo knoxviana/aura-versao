@@ -1,9 +1,14 @@
 {
-  "versao": "0.9.274",
-  "publicada_em": "2026-12-21",
-  "nota": "Inadimplencia: o botao de analise agora monta a regua de cobranca direto no sistema, sem IA. Mesma orientacao de acoes na tela.",
+  "versao": "0.9.275",
+  "publicada_em": "2026-12-22",
+  "nota": "Seguranca: a documentacao tecnica da API (Swagger) deixa de ficar aberta na internet. O administrador abre pelo botao Documentacao da API, em Sobre esta instancia.",
   "url": "https://github.com/knoxviana/ecosistema_aura/releases",
   "historico": [
+    {
+      "versao": "0.9.275",
+      "publicada_em": "2026-12-22",
+      "nota": "Seguranca: a documentacao tecnica da API (Swagger) deixa de ficar aberta na internet. O administrador abre pelo botao Documentacao da API, em Sobre esta instancia."
+    },
     {
       "versao": "0.9.274",
       "publicada_em": "2026-12-21",
